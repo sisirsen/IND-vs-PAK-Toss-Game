@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Toss Ind Vs Pak</title>
+  <style>
+    body{
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <h1>IND VS PAK</h1>
+
+  <button onclick="toss()">Toss</button>
+  <h2 id="result"></h2>
+
+  <script>
+    function toss() {
+      let randomChoice = Math.random()*2;
+      let result;
+
+      if (randomChoice > 0.5) {
+        result = "India won the toss!";
+      } else {
+        result = "Pakistan won the toss!";
+      }
+alert(`Umpire Flip The Coin umpire choice is ${result} `)
+      document.getElementById("result").innerText = result;
+    }
+  </script>
+</body>
+</html>
